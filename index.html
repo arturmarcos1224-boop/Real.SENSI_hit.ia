@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>REAL SENSI ULTRA GOLD V22</title>
+
+<style>
+
+/* =========================
+   ROOT
+========================= */
+
+:root{
+
+--gold:#ffd700;
+--gold2:#ff9800;
+--gold3:#fff176;
+
+--bg:#050505;
+
+--green:#00ff88;
+--red:#ff3b3b;
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+
+background:
+radial-gradient(circle at top,#1a1200 0%,#050505 60%);
+
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+overflow-x:hidden;
+
+color:#fff;
+
+}
+
+/* =========================
+   ENTRY
+========================= */
+
+.entry{
+
+display:flex;
+flex-direction:column;
+align-items:center;
+
+padding:40px 20px;
+
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+
+font-size:72px;
+
+font-weight:900;
+
+letter-spacing:2px;
+
+background:
+linear-gradient(
+180deg,
+#fff9c4 0%,
+#ffe95c 20%,
+#ffd700 45%,
+#ffb300 75%,
+#ff9100 100%
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+filter:
+drop-shadow(0 0 8px #ffd700)
+drop-shadow(0 0 18px #ffd700)
+drop-shadow(0 0 35px #ffae00)
+drop-shadow(0 0 60px #ff9100);
+
+animation:
+logoPulse 1.8s infinite alternate;
+
+text-align:center;
+
+}
+
+@keyframes logoPulse{
+
+0%{
+transform:scale(1);
+}
+
+100%{
+transform:scale(1.03);
+}
+
+}
+
+/* =========================
+   SUB
+========================= */
+
+.sub{
+
+margin-top:12px;
+
+font-size:15px;
+
+font-weight:700;
+
+letter-spacing:5px;
+
+color:#ffe082;
+
+text-shadow:
+0 0 10px rgba(255,215,0,.8),
+0 0 25px rgba(255,174,0,.7);
+
+animation:
+subGlow 2s infinite alternate;
+
+}
+
+@keyframes subGlow{
+
+100%{
+
+opacity:.8;
+
+text-shadow:
+0 0 15px #ffd700,
+0 0 35px #ff9800;
+
+}
+
+}
+
+/* =========================
+   INPUT
+========================= */
+
+.senha-input,
+select,
+input{
+
+margin-top:20px;
+
+width:300px;
+
+padding:18px;
+
+border-radius:18px;
+
+border:
+1px solid rgba(255,215,0,.25);
+
+background:#111;
+
+color:#fff;
+
+font-size:16px;
+
+outline:none;
+
+text-align:center;
+
+box-shadow:
+0 0 10px rgba(255,215,0,.15),
+0 0 25px rgba(255,174,0,.08);
+
+}
+
+.senha-input:focus,
+select:focus,
+input:focus{
+
+border-color:#ffd700;
+
+box-shadow:
+0 0 15px rgba(255,215,0,.4),
+0 0 35px rgba(255,174,0,.2);
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.enter,
+.btn{
+
+margin-top:30px;
+
+padding:22px 70px;
+
+border:none;
+
+border-radius:24px;
+
+font-size:22px;
+
+font-weight:900;
+
+cursor:pointer;
+
+color:#fff;
+
+background:
+linear-gradient(
+135deg,
+#fff176,
+#ffd700,
+#ffb300,
+#ff9100
+);
+
+box-shadow:
+0 0 12px #ffd700,
+0 0 25px #ffd700,
+0 0 50px #ffae00,
+0 0 80px rgba(255,145,0,.8);
+
+transition:.25s;
+
+animation:
+btnPulse 1.4s infinite alternate;
+
+}
+
+.enter:hover,
+.btn:hover{
+
+transform:scale(1.05);
+
+}
+
+@keyframes btnPulse{
+
+100%{
+
+transform:scale(1.03);
+
+box-shadow:
+0 0 18px #fff176,
+0 0 35px #ffd700,
+0 0 60px #ffae00,
+0 0 100px #ff9100;
+
+}
+
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.erro-senha{
+
+display:none;
+
+margin-top:12px;
+
+font-size:14px;
+
+font-weight:700;
+
+color:#ff3b3b;
+
+text-shadow:
+0 0 10px #ff3b3b;
+
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+
+display:none;
+
+width:100%;
+max-width:500px;
+
+padding:30px;
+
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+
+margin-top:25px;
+
+background:
+linear-gradient(
+180deg,
+rgba(255,215,0,.08),
+rgba(255,145,0,.03)
+);
+
+border:
+1px solid rgba(255,215,0,.15);
+
+padding:25px;
+
+border-radius:28px;
+
+backdrop-filter:blur(10px);
+
+box-shadow:
+0 0 25px rgba(255,215,0,.08);
+
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.title{
+
+font-size:26px;
+
+font-weight:900;
+
+margin-bottom:20px;
+
+text-align:center;
+
+color:#ffd700;
+
+text-shadow:
+0 0 10px #ffd700,
+0 0 30px #ff9800;
+
+}
+
+/* =========================
+   LOADER
+========================= */
+
+#loader{
+
+display:none;
+
+margin-top:30px;
+
+text-align:center;
+
+}
+
+.scan-box{
+
+margin-top:20px;
+
+width:100%;
+height:24px;
+
+background:#111;
+
+border-radius:30px;
+
+overflow:hidden;
+
+border:1px solid rgba(255,215,0,.2);
+
+}
+
+.scan-fill{
+
+width:0%;
+
+height:100%;
+
+background:
+linear-gradient(
+90deg,
+#fff176,
+#ffd700,
+#ff9800
+);
+
+box-shadow:
+0 0 20px #ffd700;
+
+transition:.2s;
+
+}
+
+/* =========================
+   RESULT
+========================= */
+
+#result{
+
+display:none;
+
+margin-top:30px;
+
+}
+
+/* =========================
+   SENSI
+========================= */
+
+.sensi-box{
+
+background:
+linear-gradient(
+180deg,
+rgba(255,215,0,.07),
+rgba(255,145,0,.02)
+);
+
+padding:25px;
+
+border-radius:30px;
+
+border:
+1px solid rgba(255,215,0,.15);
+
+box-shadow:
+0 0 30px rgba(255,215,0,.1);
+
+}
+
+.sensi-top{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+.sensi-title{
+
+font-size:22px;
+font-weight:900;
+
+color:#ffd700;
+
+}
+
+.sensi-badge{
+
+padding:10px 18px;
+
+border-radius:14px;
+
+background:
+linear-gradient(
+135deg,
+#ffd700,
+#ff9800
+);
+
+font-weight:900;
+
+color:#000;
+
+}
+
+.sensi-item{
+
+margin-top:20px;
+
+}
+
+.sensi-info{
+
+display:flex;
+justify-content:space-between;
+
+margin-bottom:8px;
+
+}
+
+.sensi-name{
+
+font-weight:800;
+
+}
+
+.sensi-number{
+
+font-weight:900;
+
+color:#ffd700;
+
+}
+
+.sensi-bar{
+
+width:100%;
+height:16px;
+
+background:#111;
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+.sensi-fill{
+
+height:100%;
+
+border-radius:30px;
+
+background:
+linear-gradient(
+90deg,
+#fff176,
+#ffd700,
+#ff9800
+);
+
+box-shadow:
+0 0 20px #ffd700;
+
+}
+
+/* =========================
+   FIRE BUTTON
+========================= */
+
+.fire-box{
+
+margin-top:30px;
+
+padding:20px;
+
+border-radius:22px;
+
+text-align:center;
+
+background:
+linear-gradient(
+135deg,
+rgba(255,215,0,.12),
+rgba(255,145,0,.08)
+);
+
+border:
+1px solid rgba(255,215,0,.15);
+
+}
+
+.fire-number{
+
+font-size:52px;
+
+font-weight:900;
+
+color:#ffd700;
+
+text-shadow:
+0 0 15px #ffd700,
+0 0 40px #ff9800;
+
+}
+
+.fire-text{
+
+margin-top:8px;
+
+font-weight:800;
+
+letter-spacing:2px;
+
+}
+
+/* =========================
+   DPI
+========================= */
+
+.dpi-result{
+
+margin-top:20px;
+
+padding:16px;
+
+border-radius:18px;
+
+background:
+rgba(255,215,0,.08);
+
+text-align:center;
+
+font-weight:900;
+
+color:#ffd700;
+
+border:
+1px solid rgba(255,215,0,.2);
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:600px){
+
+.logo{
+font-size:48px;
+}
+
+.enter,
+.btn{
+width:100%;
+padding:20px;
+}
+
+.senha-input,
+select,
+input{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- =========================
+   ENTRADA
+========================= -->
+
+<div class="entry">
+
+<div class="logo">
+REAL SENSI
+</div>
+
+<div class="sub">
+ULTRA GOLD V22
+</div>
+
+<input
+type="password"
+id="senha"
+placeholder="DIGITE A SENHA"
+class="senha-input"
+>
+
+<div
+id="erroSenha"
+class="erro-senha"
+>
+SENHA INCORRETA
+</div>
+
+<button
+class="enter"
+onclick="abrirPainel()"
+>
+⚡ ENTRAR
+</button>
+
+</div>
+
+<!-- =========================
+   PAINEL
+========================= -->
+
+<div class="container">
+
+<div class="card">
+
+<div class="title">
+⚡ IA CALIBRADORA
+</div>
+
+<input
+id="marca"
+placeholder="MARCA DO CELULAR"
+>
+
+<input
+id="modelo"
+placeholder="MODELO"
+>
+
+<input
+id="famoso"
+placeholder="INFLUENCIADOR"
+>
+
+<select id="tipo">
+
+<option>BAIXA</option>
+<option selected>MEDIA</option>
+<option>ALTA</option>
+
+</select>
+
+<select id="modo">
+
+<option>PADRÃO</option>
+<option>ESPECIAL</option>
+<option>HACKER</option>
+
+</select>
+
+<select id="calibragem">
+
+<option>CALIBRADA</option>
+<option>PRO</option>
+
+</select>
+
+<select
+id="usarDpi"
+onchange="toggleDpi()"
+>
+
+<option>OFF</option>
+<option>ON</option>
+
+</select>
+
+<div
+id="dpiField"
+style="display:none;"
+>
+
+<input
+id="dpi"
+type="number"
+placeholder="DPI"
+>
+
+</div>
+
+<button
+class="btn"
+onclick="processar()"
+>
+⚡ GERAR SENSI
+</button>
+
+<!-- LOADER -->
+
+<div id="loader">
+
+<h2 id="armaNome">
+ESCANEANDO
+</h2>
+
+<div class="scan-box">
+
+<div
+class="scan-fill"
+id="scanFill"
+></div>
+
+</div>
+
+<h2
+id="scanPercent"
+style="margin-top:12px;"
+>
+0%
+</h2>
+
+</div>
+
+<!-- RESULT -->
+
+<div id="result">
+
+<div id="cards"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+/* =========================
+   ALVOS
+========================= */
+
+const scans=[
+
+"MP40 PREDADORA",
+"M1014 EVO",
+"AK DRAGÃO",
+"UMP BOOYAH",
+"SCAR TITAN",
+"M1887 ONE PUNCH"
+
+];
+
+/* =========================
+   ABRIR
+========================= */
+
+function abrirPainel(){
+
+const senha =
+document.getElementById("senha").value;
+
+const erro =
+document.getElementById("erroSenha");
+
+if(senha !== "RS_sensi"){
+
+erro.style.display="block";
+
+navigator.vibrate?.(200);
+
+return;
+
+}
+
+erro.style.display="none";
+
+document.querySelector(".entry")
+.style.display="none";
+
+document.querySelector(".container")
+.style.display="block";
+
+}
+
+/* =========================
+   DPI
+========================= */
+
+function toggleDpi(){
+
+const usar=
+document.getElementById("usarDpi").value;
+
+document.getElementById("dpiField")
+.style.display=
+usar==="ON"
+?"block"
+:"none";
+
+}
+
+/* =========================
+   PROCESSAR
+========================= */
+
+function processar(){
+
+document.getElementById("loader")
+.style.display="block";
+
+document.getElementById("result")
+.style.display="none";
+
+const armaNome=
+document.getElementById("armaNome");
+
+const scanPercent=
+document.getElementById("scanPercent");
+
+const scanFill=
+document.getElementById("scanFill");
+
+let percent=0;
+
+/* TROCA ARMAS */
+
+let troca=
+setInterval(()=>{
+
+const alvo=
+scans[
+Math.floor(
+Math.random()*scans.length
+)
+];
+
+armaNome.innerText=
+"ESCANEANDO : "+alvo;
+
+},180);
+
+/* SCAN */
+
+let scan=
+setInterval(()=>{
+
+percent+=4;
+
+if(percent>100){
+
+percent=100;
+
+}
+
+scanPercent.innerText=
+percent+"%";
+
+scanFill.style.width=
+percent+"%";
+
+},100);
+
+/* FINAL */
+
+setTimeout(()=>{
+
+clearInterval(troca);
+
+clearInterval(scan);
+
+document.getElementById("loader")
+.style.display="none";
+
+gerar();
+
+},2600);
+
+}
+
+/* =========================
+   BARRAS
+========================= */
+
+function criarBarra(nome,valor){
+
+if(valor>200){
+valor=200;
+}
+
+if(valor<0){
+valor=0;
+}
+
+let largura =
+(valor / 200) * 100;
+
+return`
+
+<div class="sensi-item">
+
+<div class="sensi-info">
+
+<div class="sensi-name">
+${nome}
+</div>
+
+<div class="sensi-number">
+${valor}
+</div>
+
+</div>
+
+<div class="sensi-bar">
+
+<div
+class="sensi-fill"
+style="width:${largura}%"
+></div>
+
+</div>
+
+</div>
+
+`;
+
+}
+
+/* =========================
+   GERAR
+========================= */
+
+function gerar(){
+
+const marca =
+document.getElementById("marca")
+.value
+.toLowerCase()
+.trim();
+
+const modelo =
+document.getElementById("modelo")
+.value
+.toLowerCase()
+.trim();
+
+const influenciador =
+document.getElementById("famoso")
+.value
+.toLowerCase()
+.trim();
+
+const tipo =
+document.getElementById("tipo")
+.value;
+
+const modo =
+document.getElementById("modo")
+.value;
+
+const calibragem =
+document.getElementById("calibragem")
+.value;
+
+const dpi =
+Number(
+document.getElementById("dpi").value || 0
+);
+
+let identity =
+marca +
+modelo +
+influenciador +
+tipo +
+modo +
+calibragem +
+dpi;
+
+let seed = 0;
+
+for(let i=0;i<identity.length;i++){
+
+seed +=
+identity.charCodeAt(i)
+* (i+1);
+
+}
+
+function calibrado(min,max,peso=1){
+
+let valor = (
+(seed * peso)
+% (max-min+1)
+) + min;
+
+return Math.floor(valor);
+
+}
+
+let base;
+
+if(tipo==="BAIXA"){
+
+base = {
+
+geral:[118,145],
+red:[110,140],
+mira2:[105,132],
+mira4:[95,125],
+awm:[82,112],
+livre:[75,105],
+botao:[48,54]
+
+};
+
+}
+
+if(tipo==="MEDIA"){
+
+base = {
+
+geral:[145,175],
+red:[138,168],
+mira2:[132,160],
+mira4:[120,150],
+awm:[110,140],
+livre:[100,130],
+botao:[52,60]
+
+};
+
+}
+
+if(tipo==="ALTA"){
+
+base = {
+
+geral:[176,200],
+red:[170,196],
+mira2:[162,190],
+mira4:[150,182],
+awm:[138,170],
+livre:[125,160],
+botao:[58,66]
+
+};
+
+}
+
+let sensi = {
+
+geral:
+calibrado(...base.geral,2),
+
+red:
+calibrado(...base.red,3),
+
+mira2:
+calibrado(...base.mira2,4),
+
+mira4:
+calibrado(...base.mira4,5),
+
+awm:
+calibrado(...base.awm,6),
+
+livre:
+calibrado(...base.livre,7),
+
+botao:
+calibrado(...base.botao,8)
+
+};
+
+document.getElementById("cards")
+.innerHTML=
+
+`
+
+<div class="sensi-box">
+
+<div class="sensi-top">
+
+<div class="sensi-title">
+IA CALIBRADA PRO
+</div>
+
+<div class="sensi-badge">
+⚡ ${tipo}
+</div>
+
+</div>
+
+${criarBarra("GERAL",sensi.geral)}
+
+${criarBarra("PONTO VERMELHO",sensi.red)}
+
+${criarBarra("MIRA 2X",sensi.mira2)}
+
+${criarBarra("MIRA 4X",sensi.mira4)}
+
+${criarBarra("AWM",sensi.awm)}
+
+${criarBarra("OLHADINHA",sensi.livre)}
+
+<div class="fire-box">
+
+<div class="fire-number">
+${sensi.botao}
+</div>
+
+<div class="fire-text">
+BOTÃO ULTRA CALIBRADO
+</div>
+
+</div>
+
+${
+dpi
+?`
+
+<div class="dpi-result">
+DPI ANALISADA : ${dpi}
+</div>
+
+`
+:""
+}
+
+</div>
+
+`;
+
+document.getElementById("result")
+.style.display="block";
+
+}
+
+</script>
+</body>
+  </html>
